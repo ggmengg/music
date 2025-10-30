@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.player-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    width: 350px;
+    text-align: center;
+}
+
+.song-info h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2em;
+    color: #333;
+}
+
+.song-info p {
+    margin: 0 0 20px 0;
+    font-size: 0.9em;
+    color: #777;
+}
+
+.controls button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.controls button:hover {
+    background-color: #0056b3;
+}
+
+#pause-btn {
+    background-color: #ffc107;
+}
+
+#pause-btn:hover {
+    background-color: #e0a800;
+}
+
+#prev-btn, #next-btn {
+    background-color: #6c757d;
+}
+
+#prev-btn:hover, #next-btn:hover {
+    background-color: #5a6268;
+}
+
+#playlist {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+#playlist li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#playlist li:hover {
+    background-color: #f9f9f9;
+}
+
+/* 用來高亮顯示目前播放的歌曲 */
+#playlist li.active {
+    background-color: #e6f2ff;
+    color: #007bff;
+    font-weight: bold;
+}

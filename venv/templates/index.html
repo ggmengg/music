@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask 音樂播放器</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="player-container">
+        <h2>我的音樂播放器</h2>
+        
+        <audio id="audio-player"></audio>
+        
+        <div class="song-info">
+            <h3 id="current-song-title">尚未播放</h3>
+            <p id="current-song-artist"></p>
+        </div>
+
+        <div class="controls">
+            <button id="prev-btn">上一首</button>
+            <button id="play-btn">播放</button>
+            <button id="pause-btn">暫停</button>
+            <button id="next-btn">下一首歌</button>
+        </div>
+
+        <h3>播放清單</h3>
+        <ul id="playlist">
+            </ul>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/player.js') }}"></script>
+</body>
+</html>
